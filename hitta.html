@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Hitta till Hotell Bright – karta, adress och vägbeskrivning till Storgatan 1 i Storstad." />
+  <title>Hitta – Hotell Bright</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Merriweather:wght@700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="347-logo-1712247261.394color-30694B.svg" alt="Bild" width="130" height="130" />
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=80&fm=webp"
+      alt="Vy över en grön skog med solljus" width="1200" height="160" loading="lazy" />
+  </header>
+
+  <!-- ===== NAVIGERING ===== -->
+  <nav aria-label="Huvudmeny">
+    <div class="nav-inner">
+      <span class="nav-title">Hitta</span>
+      <button id="hamburger" class="hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Öppna meny">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html" class="active" aria-current="page">Hitta</a></li>
+        <li><a href="mat.html">Mat</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== INNEHÅLL ===== -->
+  <main>
+    <div class="content-grid">
+
+      <!-- Vänster kort – karta + adress -->
+      <section class="card" aria-labelledby="hitta-heading">
+        <h1 id="hitta-heading">Hitta</h1>
+
+        <p>Vi finns centralt i Storstad, med goda kommunikationer och gratis parkering.</p>
+
+        <!-- Responsiv Google Maps-inbäddning (16:9) -->
+        <div class="map-wrap">
+          <iframe title="Karta över Hotell Bright, Storgatan 1, Storstad"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2253.8!2d13.0!3d55.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zTWFsbcO2!5e0!3m2!1ssv!2sse!4v1700000000000!5m2!1ssv!2sse"
+            loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+
+      <!-- Höger kort – kontaktuppgifter och vägbeskrivning -->
+      <section class="card" aria-labelledby="kontakt-heading">
+        <h2 id="kontakt-heading">Kontakt &amp; adress</h2>
+
+        <address>
+          <strong>Hotell Bright</strong><br />
+          Storgatan 1<br />
+          123 45 Storstad<br /><br />
+          Telefon: <a href="tel:+4601212345">012 – 12 34 56</a><br />
+          E-post: <a href="mailto:info@hotellbright.se">info@hotellbright.se</a>
+        </address>
+
+        <h2 class="section-heading-spaced">Vägbeskrivning</h2>
+        <p>
+          Med bil: Följ E6 mot Storstad centrum, ta av vid avfart 22 och
+          följ skyltarna mot Storgatan. Gratis parkering finns bakom hotellet.
+        </p>
+        <p>
+          Med tåg: Stiga av vid Storstad Centralstation, gå sedan fem minuter
+          rakt fram längs Storgatan.
+        </p>
+        <p>
+          Med flyg: Storstad flygplats ligger 20 minuter bort med taxi eller
+          flygbuss som stannar utanför hotellet.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== SIDFOT ===== -->
+  <footer>
+    <address>
+      Hotell Bright | Storgatan 1 | 123 45 Storstad |
+      <a href="tel:+4601212345">012 – 12 34 56</a>
+    </address>
+  </footer>
+
+</body>
+
+</html>

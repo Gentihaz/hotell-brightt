@@ -1,0 +1,480 @@
+/* ============================================
+   Hotell Bright – style.css
+   Gemensam stilmall för alla sidor
+   ============================================ */
+
+/* ---------- CSS-variabler ---------- */
+:root {
+  --col-bg: #a8c8a8;
+  --col-nav: #2ecc71;
+  --col-nav-dark: #27ae60;
+  --col-card: #0d4a2a;
+  --col-footer: #0a3d22;
+  --col-text: #ffffff;
+  --col-btn: #4de88e;
+  --col-btn-text: #0a3d22;
+  --radius-lg: 18px;
+  --radius-sm: 10px;
+  --max-width: 1200px;
+  --font-body: 'Lato', sans-serif;
+  --font-heading: 'Merriweather', serif;
+}
+
+/* ---------- Reset & bas ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--col-bg);
+  color: var(--col-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Typografi ---------- */
+h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  margin-bottom: 0.75rem;
+}
+
+.page-title {
+  padding: 8px 0 12px;
+  font-family: var(--font-heading);
+}
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  margin-bottom: 0.4rem;
+}
+
+.mat-label,
+.nav-links a.mat-label,
+.nav-links a.active.mat-label {
+  color: #0a3d22;
+}
+
+p {
+  text-align: left;
+  max-width: 65ch;
+  margin-bottom: 0.8rem;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* ---------- Header / banner ---------- */
+.site-header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  overflow: hidden;
+  max-height: 160px;
+}
+
+.site-header .logo-wrap {
+  background: #f0f5e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.site-header .logo-wrap img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+}
+
+.site-header .hero-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+/* ---------- Navigering ---------- */
+nav {
+  background: var(--col-nav);
+  border-radius: var(--radius-lg);
+  margin: 14px 18px;
+  padding: 0 20px;
+  position: relative;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 52px;
+}
+
+.nav-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--col-footer);
+  display: none;
+  /* visas enbart mobil */
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--col-footer);
+  font-weight: 600;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  border-color: var(--col-footer);
+}
+
+/* Hamburgermeny – dold på desktop */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+  aria-label: "Meny";
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: var(--col-footer);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* ---------- Huvudinnehåll ---------- */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 18px 24px;
+}
+
+/* Tvåkolumns grid för desktop */
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+/* Kort / paneler */
+.card {
+  background: var(--col-card);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+}
+
+.card-no-padding {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* ---------- Sidfot ---------- */
+footer {
+  background: var(--col-footer);
+  border-radius: var(--radius-lg);
+  margin: 0 18px 16px;
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--col-text);
+}
+
+footer a {
+  color: var(--col-btn);
+  text-decoration: underline;
+}
+
+/* ---------- Formulär ---------- */
+.form-group {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.form-group-full {
+  grid-template-columns: 1fr;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: #ffffff;
+  color: #111;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  font-size: 0.95rem;
+  font-family: var(--font-body);
+  width: 100%;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--col-btn);
+  color: var(--col-btn-text);
+  border: none;
+  border-radius: var(--radius-lg);
+  padding: 10px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s;
+  margin-top: 8px;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+.btn-small {
+  padding: 7px 18px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Mat-sida ---------- */
+.food-card {
+  background: var(--col-card);
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.food-item {
+  text-align: center;
+}
+
+.food-item img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+}
+
+.food-item h2 {
+  margin-bottom: 6px;
+}
+
+.food-item h3 {
+  margin-bottom: 6px;
+}
+
+/* ---------- Adress och länkstil ---------- */
+address {
+  font-style: normal;
+  line-height: 2;
+}
+
+address a {
+  color: var(--col-btn);
+}
+
+.section-heading-spaced {
+  margin-top: 1.4rem;
+}
+
+.food-info-paragraph {
+  margin-top: 1rem;
+}
+
+/* ---------- Karta ---------- */
+.map-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  /* 16:9 */
+  margin-top: 14px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.map-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---------- Välkommen-sida: bild i höger kort ---------- */
+.welcome-img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+/* ============================================
+   RESPONSIV – mobilanpassning
+   ============================================ */
+@media (max-width: 700px) {
+
+  /* Header */
+  .site-header {
+    grid-template-columns: 90px 1fr;
+    max-height: 110px;
+  }
+
+  .site-header .logo-wrap img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .site-header .hero-img {
+    height: 110px;
+  }
+
+  /* Nav */
+  nav {
+    border-radius: var(--radius-sm);
+    margin: 10px 12px;
+    padding: 0 16px;
+  }
+
+  .nav-title {
+    display: block;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--col-nav);
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    padding: 8px 20px 14px;
+    z-index: 100;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    font-size: 1rem;
+  }
+
+  /* Innehåll */
+  main {
+    padding: 0 12px 20px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  /* Formulär */
+  .form-group {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group label {
+    font-weight: 600;
+  }
+
+  /* Mat */
+  .food-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  /* Footer */
+  footer {
+    margin: 0 12px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Hamburgermeny – öppen state (JS lägger till .open på nav) */
+nav.open .hamburger span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+nav.open .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+nav.open .hamburger span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}

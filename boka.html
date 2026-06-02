@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Boka rum på Hotell Bright – fyll i dina uppgifter och välj rumstyp och datum." />
+  <title>Boka – Hotell Bright</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Merriweather:wght@700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="347-logo-1712247261.394color-30694B.svg" alt="Bild" width="130" height="130" />
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=80&fm=webp"
+      alt="Vy över en grön skog med solljus" width="1200" height="160" loading="lazy" />
+  </header>
+
+  <!-- ===== NAVIGERING ===== -->
+  <nav aria-label="Huvudmeny">
+    <div class="nav-inner">
+      <span class="nav-title">Boka</span>
+      <button id="hamburger" class="hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Öppna meny">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html">Välkommen</a></li>
+        <li><a href="boka.html" class="active" aria-current="page">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="mat.html">Mat</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== INNEHÅLL ===== -->
+  <main>
+    <form>
+      <div class="content-grid">
+
+        <!-- Vänster kort – bokningsuppgifter -->
+        <section class="card" aria-labelledby="boka-heading">
+          <h1 id="boka-heading">Boka</h1>
+
+          <div class="form-group">
+            <label for="fornamn">Förnamn</label>
+            <input type="text" id="fornamn" name="fornamn" autocomplete="given-name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="efternamn">Efternamn</label>
+            <input type="text" id="efternamn" name="efternamn" autocomplete="family-name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="rumstyp">Rumstyp</label>
+            <select id="rumstyp" name="rumstyp">
+              <option value="">– Välj rumstyp –</option>
+              <option value="standard">Standardrum</option>
+              <option value="deluxe">Deluxerum</option>
+              <option value="svit">Svit</option>
+              <option value="familj">Familjerum</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="incheckning">Incheckning</label>
+            <input type="date" id="incheckning" name="incheckning" />
+          </div>
+
+          <div class="form-group">
+            <label for="utcheckning">Utcheckning</label>
+            <input type="date" id="utcheckning" name="utcheckning" />
+          </div>
+
+          <button class="btn" type="submit">Skicka bokning</button>
+        </section>
+
+        <!-- Höger kort – övrigt / kommentar -->
+        <section class="card" aria-labelledby="ovrigt-heading">
+          <h2 id="ovrigt-heading">Övrigt</h2>
+
+          <div class="form-group form-group-full">
+            <label for="ovrigt-text">Övriga önskemål eller kommentarer</label>
+            <textarea id="ovrigt-text" name="ovrigt" rows="8"></textarea>
+          </div>
+        </section>
+
+      </div>
+    </form>
+  </main>
+
+  <!-- ===== SIDFOT ===== -->
+  <footer>
+    <address>
+      Hotell Bright | Storgatan 1 | 123 45 Storstad |
+      <a href="tel:+4601212345">012 – 12 34 56</a>
+    </address>
+  </footer>
+
+</body>
+
+</html>

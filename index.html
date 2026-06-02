@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Välkommen till Hotell Bright – ett naturnära hotell med personlig service i hjärtat av Storstad." />
+  <title>Välkommen – Hotell Bright</title>
+
+  <!-- Preconnect för Google Fonts (A-krav: extern resurs laddas effektivt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Merriweather:wght@700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <!-- SVG-logotyp inline – ingen extern bildfil krävs -->
+      <img src="347-logo-1712247261.394color-30694B.svg" alt="Bild" width="130" height="130" />
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=80&fm=webp"
+      alt="Vy över en grön skog med solljus" width="1200" height="160" loading="eager" fetchpriority="high" />
+  </header>
+
+  <!-- ===== NAVIGERING ===== -->
+  <nav aria-label="Huvudmeny">
+    <div class="nav-inner">
+      <span class="nav-title">Välkommen</span>
+      <button id="hamburger" class="hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Öppna meny">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html" class="active" aria-current="page">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="mat.html">Mat</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== INNEHÅLL ===== -->
+  <main>
+    <div class="content-grid">
+
+      <!-- Vänster kort – text -->
+      <section class="card" aria-labelledby="welcome-heading">
+        <h1 id="welcome-heading">Välkommen</h1>
+        <p>
+          Hotell Bright ligger inbäddat bland böljande skogar och erbjuder ett
+          lugnt och naturnära uppehåll. Oavsett om du besöker oss i affärer
+          eller för avkoppling lovar vi ett varmt bemötande och förstklassig service.
+        </p>
+        <p>
+          Våra rum är inredda med omsorg och miljövänliga material. Vi strävar
+          efter att ge varje gäst en upplevelse som känns personlig och minnesvärd.
+          Frukostbuffén serveras varje morgon med lokala råvaror.
+        </p>
+        <p>
+          Välkommen att boka ditt rum – vi ser fram emot att ta hand om dig
+          under din vistelse på Hotell Bright.
+        </p>
+      </section>
+
+      <!-- Höger kort – bild -->
+      <div class="card card-no-padding">
+        <img class="welcome-img" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80&fm=webp"
+          alt="Elegant hotellrum med grön inredning och naturmaterial" width="800" height="534" loading="lazy" />
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== SIDFOT ===== -->
+  <footer>
+    <address>
+      Hotell Bright | Storgatan 1 | 123 45 Storstad |
+      <a href="tel:+4601212345">012 – 12 34 56</a>
+    </address>
+  </footer>
+
+</body>
+
+</html>

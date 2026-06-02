@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Mat på Hotell Bright – njut av frukost, lunch, middag och specialmenyer tillagade med lokala råvaror." />
+  <title>Mat – Hotell Bright</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&family=Merriweather:wght@700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="347-logo-1712247261.394color-30694B.svg" alt="Bild" width="130" height="130" />
+    </div>
+    <img class="hero-img" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=80&fm=webp"
+      alt="Vy över en grön skog med solljus" width="1200" height="160" loading="lazy" />
+  </header>
+
+  <!-- ===== NAVIGERING ===== -->
+  <nav aria-label="Huvudmeny">
+    <div class="nav-inner">
+      <span class="nav-title">Mat</span>
+      <button id="hamburger" class="hamburger" aria-controls="nav-links" aria-expanded="false" aria-label="Öppna meny">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links" role="list">
+        <li><a href="index.html">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="mat.html" class="active mat-label" aria-current="page">Mat</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== INNEHÅLL ===== -->
+  <main>
+    <h1 class="page-title mat-label">Mat</h1>
+
+    <div class="content-grid">
+
+      <!-- Vänster kort – Frukost & Lunch -->
+      <div class="food-card">
+        <div class="food-grid">
+
+          <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=600&q=75&fm=webp"
+              alt="Frukostbuffé med croissanter, frukt och juice" width="600" height="450" loading="lazy" />
+            <h2>Frukost</h2>
+            <a href="#frukost-info" class="btn btn-small">Läs mer</a>
+          </div>
+
+          <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=75&fm=webp"
+              alt="Lunchbuffé med sallader och varma rätter" width="600" height="450" loading="lazy" />
+            <h2>Lunch</h2>
+            <a href="#lunch-info" class="btn btn-small">Läs mer</a>
+          </div>
+
+        </div>
+
+        <p id="frukost-info" class="food-info-paragraph">
+          Vår frukostbuffé serveras dagligen 07:00–10:00 och innehåller ekologiska
+          och lokalt producerade råvaror. Välj bland varma och kalla rätter,
+          nybakat bröd, färskpressad juice och mycket mer.
+        </p>
+
+        <p id="lunch-info">
+          Lunchen serveras vardagar 11:30–14:00 och erbjuder två varmrätter –
+          varav en alltid är vegetarisk – samt salladsbuffé och dryck.
+          Välkomna att boka bord i förväg via telefon.
+        </p>
+      </div>
+
+      <!-- Höger kort – Middag & Speciell -->
+      <div class="food-card">
+        <div class="food-grid">
+
+          <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=75&fm=webp"
+              alt="Elegant middagsduk med vinglas och fint anrättad mat" width="600" height="450" loading="lazy" />
+            <h2>Middag</h2>
+            <a href="#middag-info" class="btn btn-small">Läs mer</a>
+          </div>
+
+          <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=600&q=75&fm=webp"
+              alt="Färgglada exotiska frukter – specialmeny" width="600" height="450" loading="lazy" />
+            <h2>Speciell</h2>
+            <a href="#special-info" class="btn btn-small">Läs mer</a>
+          </div>
+
+        </div>
+
+        <p id="middag-info" class="food-info-paragraph">
+          Vår restaurang erbjuder à la carte-middag varje kväll 18:00–22:00.
+          Menyn växlar säsongsvis och skapas av vår köksmästare med råvaror
+          från lokala producenter. Bordsbokning rekommenderas varmt.
+        </p>
+
+        <p id="special-info">
+          Har ni speciella kostbehov eller vill arrangera ett sällskapsmiddagar,
+          konferenslunch eller frukostmöte? Kontakta oss så skräddarsyr vi
+          ett upplägg som passar er grupp perfekt.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== SIDFOT ===== -->
+  <footer>
+    <address>
+      Hotell Bright | Storgatan 1 | 123 45 Storstad |
+      <a href="tel:+4601212345">012 – 12 34 56</a>
+    </address>
+  </footer>
+
+</body>
+
+</html>
